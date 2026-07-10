@@ -60,3 +60,4 @@ Where:
 ### 6. Visualizing the Polynomial Regression Results
 ### 7. High-Resolution Polynomial Curve
 ### 8. Predicting a New Result
+### 9.Evaluating the model performance(R² Score)
